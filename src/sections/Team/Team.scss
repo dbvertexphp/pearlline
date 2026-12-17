@@ -1,10 +1,22 @@
 @import '../../sass/colors.scss';
 
+$navy: #001f45;
+
 .team-section {
     .section-title {
+        span {
+            color: $navy;
+        }
+
         h2 {
             max-width: inherit;
         }
+    }
+
+    // Team intro paragraph
+    .pt-5 {
+        color: $navy;
+        font-weight: 500;
     }
 
     .team-card {
@@ -32,6 +44,7 @@
         h3 {
             font-size: 18px;
             font-weight: 600;
+            color: $navy;
         }
     }
 }

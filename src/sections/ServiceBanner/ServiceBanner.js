@@ -65,7 +65,7 @@ const ServiceBanner = () => {
                   </p>
                   <div className="theme-btn">
                     <Link
-                      to="/"
+                      to="/book-appointment"
                       className="navy-appointment-btn"
                       style={{
                         backgroundColor: navyColor,

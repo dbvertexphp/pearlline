@@ -12,17 +12,16 @@ const Footer = () => {
   const navyColor = "#001f3f";
 
   const footerMenu = [
-    { name: "About Us", link: "/" },
-    { name: "Dental Services", link: "/" },
-    { name: "Dentist", link: "/" },
-    { name: "Blogs", link: "/" },
-    { name: "FAQs", link: "/" },
+    { name: "About Us", link: "/about" },
+    { name: "FAQs", link: "/about#faq" },
+    { name: "Terms & Conditions", link: "/terms-and-conditions" },
+    { name: "Privacy Policy", link: "/privacy-policy" },
   ];
 
   const footerContacts = [
     {
       title: "Phone Number",
-      info: "+088 123 654 987",
+      info: "+91 8010201080",
       icon: call,
     },
     {
@@ -182,16 +181,6 @@ const Footer = () => {
         <div className="copyright-area">
           <div className="copy-text">
             <p>&copy; Dentalist. All Right Reserved</p>
-          </div>
-          <div className="copy-links">
-            <ul>
-              <li>
-                <Link to="/">Terms of Use</Link>
-              </li>
-              <li>
-                <Link to="/">Privacy Policy</Link>
-              </li>
-            </ul>
           </div>
         </div>
       </div>

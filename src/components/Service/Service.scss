@@ -1,9 +1,18 @@
 .service-box {
-    border: 1px solid #1819451a;
-    padding: 15px;
-    border-radius: 32px;
+    border: 1px solid rgba(0, 31, 63, 0.08);
+    padding: 18px;
+    border-radius: 28px;
     text-align: center;
     margin-bottom: 30px;
+    background: #ffffff;
+    box-shadow: 0 12px 30px rgba(0, 31, 63, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+
+    &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 22px 46px rgba(0, 31, 63, 0.13);
+        border-color: rgba(0, 31, 63, 0.18);
+    }
 
     .icon-area {
         background: #DBDEFA;
@@ -13,6 +22,76 @@
 
         .icon-box {
             margin: auto;
+        }
+    }
+
+    .service-carousel {
+        position: relative;
+        width: 100%;
+        height: 220px;
+        border-radius: 24px;
+        overflow: hidden;
+        background: #DBDEFA;
+        margin-bottom: 25px;
+
+        .service-carousel-track {
+            display: flex;
+            height: 100%;
+            transition: transform 0.5s ease;
+        }
+
+        .service-carousel-img {
+            flex: 0 0 100%;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+            font-size: 20px;
+            line-height: 1;
+            padding: 0;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            &.prev-btn { left: 8px; }
+            &.next-btn { right: 8px; }
+        }
+
+        .carousel-dots {
+            position: absolute;
+            bottom: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 6px;
+
+            .carousel-dot {
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                border: none;
+                padding: 0;
+                cursor: pointer;
+                background: rgba(255, 255, 255, 0.55);
+
+                &.active {
+                    background: #fff;
+                    transform: scale(1.2);
+                }
+            }
         }
     }
 

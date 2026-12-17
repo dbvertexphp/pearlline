@@ -36,7 +36,23 @@ const Expert = () => {
                     align-items: center;
                     gap: 12px;
                     margin-bottom: 12px;
-                    font-weight: 500;
+                    padding: 12px 16px;
+                    border-radius: 12px;
+                    background: rgba(0, 31, 63, 0.045);
+                    border: 1px solid rgba(0, 31, 63, 0.08);
+                    font-weight: 600;
+                    color: ${navyColor};
+                    transition: transform 0.2s ease, background-color 0.2s ease;
+                }
+
+                .expert-section ul li:hover {
+                    transform: translateX(4px);
+                    background: rgba(0, 31, 63, 0.08);
+                }
+
+                .expert-section .expert-img img {
+                    border-radius: 26px;
+                    box-shadow: 0 22px 48px rgba(0, 31, 63, 0.14);
                 }
 
                 .expert-section ul li svg {
@@ -57,8 +73,8 @@ const Expert = () => {
                     EXPERTS IN DENTAL
                   </span>
                 }
-                title="Top-notch dentistry, from Seattle's top dentists."
-                description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts"
+                title="Top-notch dentistry, from experienced dental specialists."
+                description="Our team combines clinical expertise with modern, minimally invasive technology to deliver predictable, long-lasting results."
               />
 
               <ul>

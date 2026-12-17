@@ -41,7 +41,7 @@ const Team = () => {
                     </div>
 
                     <div className="col-lg-5">
-                        <p className='pt-5'>Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups.</p>
+                        <p className='pt-5'>Our experienced dentists and caring support staff work together to give you comfortable, high-quality dental care for the whole family.</p>
                     </div>
                 </div>
 

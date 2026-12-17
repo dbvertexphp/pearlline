@@ -7,22 +7,22 @@ const ServicesData = [
     {
         'icon': iconOne,
         'title': 'Dentures',
-        'description': 'Lorem ipsum is placeholder text commonly used in the graphic,',
+        'description': 'Custom-fitted, natural-looking dentures designed for everyday comfort and a confident smile.',
     },
     {
         'icon': iconTwo,
         'title': 'Implants',
-        'description': 'Lorem ipsum is placeholder text commonly used in the graphic,',
+        'description': 'Durable, biocompatible dental implants that restore full function and look just like natural teeth.',
     },
     {
         'icon': iconThree,
         'title': 'Whitening',
-        'description': 'Lorem ipsum is placeholder text commonly used in the graphic,',
+        'description': 'Safe, clinically supervised teeth whitening that lifts deep stains for a noticeably brighter smile.',
     },
     {
         'icon': iconFour,
         'title': 'Root Canal',
-        'description': 'Lorem ipsum is placeholder text commonly used in the graphic,',
+        'description': 'Gentle, precision root canal therapy that relieves tooth pain and saves your natural tooth.',
     }
 ]
 

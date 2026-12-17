@@ -1,5 +1,51 @@
+.testimonail-section {
+    background: linear-gradient(135deg, #edf6ff 0%, #e1f0ff 100%);
+
+    .section-title span {
+        color: #001f3f;
+    }
+}
+
 .testimoni-slider {
     .slick-arrow {
         display: none !important;
+    }
+
+    .slick-dots {
+        list-style: none;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 0;
+        margin: 18px 0 0;
+
+        li {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+
+            button {
+                font-size: 0;
+                line-height: 0;
+                width: 10px;
+                height: 10px;
+                padding: 0;
+                border: none;
+                border-radius: 999px;
+                background: rgba(0, 31, 63, 0.22);
+                cursor: pointer;
+                transition: width 0.25s ease, background-color 0.25s ease;
+
+                &:before {
+                    display: none;
+                }
+            }
+
+            &.slick-active button {
+                width: 26px;
+                background: #001f3f;
+            }
+        }
     }
 }

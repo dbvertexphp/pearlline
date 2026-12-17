@@ -21,21 +21,28 @@ const Emergency = () => {
                 }
 
                 .emergency-section .theme-btn a {
-                    display: inline-block;
-                    background-color: ${navyColor} !important;
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 8px;
+                    background: linear-gradient(135deg, ${navyColor} 0%, #0a3366 100%) !important;
                     color: #ffffff !important;
-                    padding: 14px 24px;
-                    border-radius: 8px;
+                    padding: 15px 28px;
+                    border-radius: 12px;
                     text-decoration: none;
                     font-weight: 600;
-                    box-shadow: 0 10px 22px rgba(0, 31, 63, 0.22);
-                    transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+                    box-shadow: 0 12px 26px rgba(0, 31, 63, 0.24);
+                    transition: transform 0.25s ease, box-shadow 0.25s ease;
                 }
 
                 .emergency-section .theme-btn a:hover {
-                    background-color: ${navyHoverColor} !important;
-                    transform: translateY(-2px);
-                    box-shadow: 0 14px 26px rgba(0, 31, 63, 0.32);
+                    background: linear-gradient(135deg, ${navyHoverColor} 0%, #0f4382 100%) !important;
+                    transform: translateY(-3px);
+                    box-shadow: 0 16px 32px rgba(0, 31, 63, 0.34);
+                }
+
+                .emergency-section .emergency-img img {
+                    border-radius: 26px;
+                    box-shadow: 0 22px 48px rgba(0, 31, 63, 0.14);
                 }
             `}</style>
 
@@ -54,18 +61,18 @@ const Emergency = () => {
                     Dental 24H Emergency
                   </span>
                 }
-                title="Gentle, friendly treatment from our locally practice."
-                description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+                title="Gentle, prompt care whenever dental emergencies strike."
+                description="Sudden toothache, chipped tooth, or swelling? Our dedicated emergency slots ensure you receive fast, compassionate relief the same day."
               />
 
               <div className="theme-btn" style={{ marginTop: "24px" }}>
                 <Link
-                  to="/"
+                  to="/book-appointment"
                   style={{
                     backgroundColor: navyColor,
                     color: "#ffffff",
                   }}>
-                  Book an appointment
+                  Book an appointment &rarr;
                 </Link>
               </div>
             </div>

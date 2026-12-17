@@ -1,11 +1,33 @@
 .features-section {
+    background: linear-gradient(135deg, #edf6ff 0%, #e1f0ff 100%);
+
     .section-title {
+        span {
+            color: #001f3f;
+        }
+
         h2 {
             max-width: inherit;
         }
 
         p {
             max-width: 800px;
+            color: #475569;
+        }
+    }
+
+    .icon-box {
+        background: #ffffff;
+        border: 1px solid rgba(0, 31, 63, 0.07);
+        border-radius: 22px;
+        padding: 26px 24px;
+        margin-bottom: 24px;
+        box-shadow: 0 12px 28px rgba(0, 31, 63, 0.06);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+        &:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 31, 63, 0.12);
         }
     }
 }

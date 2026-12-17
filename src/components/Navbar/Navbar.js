@@ -7,8 +7,7 @@ const Navbar = () => {
   const navbarItems = [
     { name: "Home", path: "/" },
     { name: "About Us", path: "/about" },
-    { name: "Single Service", path: "/singleservice" },
-    { name: "Blogs", path: "/blogs" },
+    { name: "Gallery", path: "/gallery" },
     { name: "Contact Us", path: "/contact" },
   ];
 
@@ -58,7 +57,7 @@ const Navbar = () => {
 
               {/* Navbar Button */}
               <div className="theme-btn">
-                <Link to="/contact">Book appointment</Link>
+                <Link to="/book-appointment">Book appointment</Link>
               </div>
             </div>
           </div>

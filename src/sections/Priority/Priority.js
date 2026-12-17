@@ -53,11 +53,11 @@ const Priority = () => {
               <SectionTitle
                 subTitle="OUR PRIORITY"
                 title="Our clients are our priority"
-                description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual mockups."
+                description="Every smile is unique, so every treatment plan is too. We listen first, explain your options clearly, and care for you with gentle hands and honest advice."
               />
 
               <div className="theme-btn">
-                <Link to="/">Book an appointment</Link>
+                <Link to="/book-appointment">Book an appointment</Link>
               </div>
             </div>
           </div>

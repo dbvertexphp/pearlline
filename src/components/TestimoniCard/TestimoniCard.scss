@@ -9,9 +9,17 @@
 .testimonial-card {
     text-align: center;
     background: $color-white;
-    border-radius: 32px;
+    border: 1px solid rgba(0, 31, 63, 0.07);
+    border-radius: 28px;
     padding: 70px 30px 30px;
     position: relative;
+    box-shadow: 0 14px 34px rgba(0, 31, 63, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 22px 44px rgba(0, 31, 63, 0.14);
+    }
 
     .testimonial-img {
         position: absolute;
@@ -21,7 +29,8 @@
         margin: auto;
 
         img {
-            border: 8px solid #D9EBFA;
+            border: 6px solid #ffffff;
+            box-shadow: 0 10px 24px rgba(0, 31, 63, 0.14);
             border-radius: 50%;
             display: inline-block;
         }
@@ -31,11 +40,14 @@
         h3 {
             font-size: 18px;
             font-weight: 700;
-            margin-bottom: 15px;
+            color: #001f3f;
+            margin-bottom: 12px;
         }
         p {
             font-size: 14px;
-            margin-bottom: 15px;
+            line-height: 1.7;
+            color: #475569;
+            margin-bottom: 16px;
         }
     }
 
@@ -45,13 +57,9 @@
 
         li {
             display: inline-block;
-            color: #FF8C4B;
-            font-size: 25px;
+            color: #f59e0b;
+            font-size: 22px;
             margin: 0 2px;
-
-            &:last-child {
-                color: #C4C4C4;
-            }
         }
     }
     

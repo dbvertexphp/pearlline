@@ -48,6 +48,20 @@ const Appointment = () => {
                     box-shadow: 0 10px 22px rgba(0, 31, 63, 0.25);
                 }
 
+                .appointment-section .google-map {
+                    border-radius: 24px;
+                    overflow: hidden;
+                    box-shadow: 0 20px 45px rgba(0, 31, 63, 0.12);
+                }
+
+                .appointment-section .appointment-form-area {
+                    background: #ffffff;
+                    border: 1px solid rgba(0, 31, 63, 0.08);
+                    border-radius: 26px;
+                    padding: 36px 34px;
+                    box-shadow: 0 20px 50px rgba(0, 31, 63, 0.08);
+                }
+
                 .appointment-section .appointment-form-area input:focus,
                 .appointment-section .appointment-form-area textarea:focus,
                 .appointment-section .appointment-form-area select:focus {
@@ -73,11 +87,11 @@ const Appointment = () => {
               <SectionTitle
                 subTitle={
                   <span style={{ color: navyColor, fontWeight: 700 }}>
-                    BOOK APPOINTMENT
+                    CONTACT US
                   </span>
                 }
-                title="Care at Dentalist is pleasure"
-                description="Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts and visual"
+                title="Get in touch with our team"
+                description="Have a question about treatments, pricing, or clinic hours? Send us a message and our team will get back to you promptly."
               />
 
               <ContactForm />

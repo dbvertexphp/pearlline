@@ -1,5 +1,7 @@
 .about-section {
-    height: 750px;
+    min-height: 750px;
+    height: auto;
+    padding: 150px 0 80px; // fixed navbar ke neeche title na chhupe
     
     .about-banner-text {
         h2 {
@@ -42,7 +44,7 @@
     .about-section {
         text-align: center;
         height: 100%;
-        padding-top: 70px;
+        padding-top: 120px;
 
         .about-banner-text {
             margin-bottom: 20px;
@@ -71,7 +73,7 @@
     .about-section {
         text-align: center;
         height: 100%;
-        padding-top: 70px;
+        padding-top: 120px;
 
         .about-banner-text {
             margin-bottom: 20px;
@@ -102,7 +104,7 @@
     .about-section {
         text-align: center;
         height: 100%;
-        padding: 100px 0;
+        padding: 140px 0 80px;
 
         .about-banner-text {
             h2 {
@@ -122,7 +124,7 @@
 @media (min-width: 992px) and (max-width: 1199px) {
     .about-section {
         height: 100%;
-        padding: 100px 0;
+        padding: 140px 0 80px;
 
         .about-banner-img {
             img {

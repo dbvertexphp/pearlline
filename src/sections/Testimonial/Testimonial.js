@@ -13,35 +13,38 @@ const Testimonial = () => {
     const testimonails = [
         {
             'img': imgOne,
-            'name': 'Robert Fox',
-            'description' : 'Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts',
+            'name': 'Aarav Sharma',
+            'description' : 'The doctors explained every step clearly and made my root canal completely painless. Easily the cleanest and calmest dental clinic I have visited.',
             'ratings':[<AiFillStar/>,<AiFillStar/>,<AiFillStar/>,<AiFillStar/>,<AiFillStar/>]
         },
         {
             'img': imgTwo,
-            'name': 'Albert Flores',
-            'description' : 'Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts',
+            'name': 'Rohan Mehta',
+            'description' : 'Booked an appointment for scaling and whitening. Zero waiting time, modern equipment, and genuinely warm staff from reception to the chair.',
             'ratings':[<AiFillStar/>,<AiFillStar/>,<AiFillStar/>,<AiFillStar/>,<AiFillStar/>]
         },
         {
             'img': imgThree,
-            'name': 'Bessie Cooper',
-            'description' : 'Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts',
+            'name': 'Priya Nair',
+            'description' : 'I had been nervous about dental implants for years, but the specialist team handled everything smoothly. My smile feels completely natural again.',
             'ratings':[<AiFillStar/>,<AiFillStar/>,<AiFillStar/>,<AiFillStar/>,<AiFillStar/>]
         },
         {
             'img': imgOne,
-            'name': 'Bessie Cooper',
-            'description' : 'Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts',
+            'name': 'Vikram Kulkarni',
+            'description' : 'Took my entire family here for routine checkups. Transparent pricing, honest advice, and great care for kids as well as seniors.',
             'ratings':[<AiFillStar/>,<AiFillStar/>,<AiFillStar/>,<AiFillStar/>,<AiFillStar/>]
         }
     ]
 
     // slider
     const settings = {
-        dots: false,
+        dots: true,
         infinite: true,
-        speed: 500,
+        autoplay: true,
+        autoplaySpeed: 4000,
+        pauseOnHover: true,
+        speed: 600,
         slidesToShow: 3,
         slidesToScroll: 1,
         responsive: [
@@ -80,13 +83,13 @@ const Testimonial = () => {
                         />
                     </div>
                     <div className="col-lg-6">
-                        <p className="pt-5">Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries for previewing layouts </p>
+                        <p className="pt-5">Real stories from patients who trusted us with their checkups, restorations, and smile makeovers.</p>
                     </div>
                 </div>
 
                 <Slider {...settings} className="testimoni-slider">
                     {
-                        testimonails.map(testimonail => <TestimoniCard testimonail={testimonail} />)
+                        testimonails.map((testimonail, idx) => <TestimoniCard key={testimonail.name + idx} testimonail={testimonail} />)
                     }
                 </Slider>
                
