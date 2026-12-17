@@ -24,20 +24,21 @@ const Emergency = () => {
                     display: inline-flex;
                     align-items: center;
                     gap: 8px;
-                    background: linear-gradient(135deg, ${navyColor} 0%, #0a3366 100%) !important;
-                    color: #ffffff !important;
+                    background: #81d7f9 !important;
+                    color: #001f3f !important;
                     padding: 15px 28px;
                     border-radius: 12px;
                     text-decoration: none;
-                    font-weight: 600;
-                    box-shadow: 0 12px 26px rgba(0, 31, 63, 0.24);
-                    transition: transform 0.25s ease, box-shadow 0.25s ease;
+                    font-weight: 700;
+                    box-shadow: 0 12px 26px rgba(129, 215, 249, 0.38);
+                    transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
                 }
 
                 .emergency-section .theme-btn a:hover {
-                    background: linear-gradient(135deg, ${navyHoverColor} 0%, #0f4382 100%) !important;
+                    background: #5ecbf7 !important;
+                    color: #001f3f !important;
                     transform: translateY(-3px);
-                    box-shadow: 0 16px 32px rgba(0, 31, 63, 0.34);
+                    box-shadow: 0 16px 32px rgba(129, 215, 249, 0.5);
                 }
 
                 .emergency-section .emergency-img img {
@@ -69,8 +70,8 @@ const Emergency = () => {
                 <Link
                   to="/book-appointment"
                   style={{
-                    backgroundColor: navyColor,
-                    color: "#ffffff",
+                    backgroundColor: "#81d7f9",
+                    color: "#001f3f",
                   }}>
                   Book an appointment &rarr;
                 </Link>

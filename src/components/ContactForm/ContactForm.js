@@ -66,22 +66,22 @@ const ContactForm = () => {
     <form onSubmit={handleSubmit}>
       <style>{`
         .appointment-btn {
-          background-color: ${navyColor} !important;
-          color: #ffffff !important;
-          border: 2px solid ${navyColor} !important;
+          background-color: #81d7f9 !important;
+          color: #001f3f !important;
+          border: 2px solid #81d7f9 !important;
           padding: 12px 24px;
           border-radius: 10px;
-          font-weight: 600;
-          box-shadow: 0 8px 20px rgba(0, 31, 69, 0.2);
+          font-weight: 700;
+          box-shadow: 0 8px 20px rgba(129, 215, 249, 0.35);
           transition: all 0.3s ease;
         }
 
         .appointment-btn:hover {
-          background-color: #002f66 !important;
-          border-color: #002f66 !important;
-          color: #ffffff !important;
+          background-color: #5ecbf7 !important;
+          border-color: #5ecbf7 !important;
+          color: #001f3f !important;
           transform: translateY(-2px);
-          box-shadow: 0 12px 24px rgba(0, 31, 69, 0.3);
+          box-shadow: 0 12px 24px rgba(129, 215, 249, 0.48);
         }
 
         .appointment-btn:disabled {

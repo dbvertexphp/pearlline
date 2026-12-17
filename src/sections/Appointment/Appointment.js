@@ -33,19 +33,21 @@ const Appointment = () => {
                 .appointment-section .appointment-form-area button[type="submit"],
                 .appointment-section .appointment-form-area .theme-btn a,
                 .appointment-section .appointment-form-area .theme-btn button {
-                    background-color: ${navyColor} !important;
-                    border-color: ${navyColor} !important;
-                    color: #ffffff !important;
+                    background-color: #81d7f9 !important;
+                    border-color: #81d7f9 !important;
+                    color: #001f3f !important;
+                    font-weight: 700;
                     transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
                 }
 
                 .appointment-section .appointment-form-area button[type="submit"]:hover,
                 .appointment-section .appointment-form-area .theme-btn a:hover,
                 .appointment-section .appointment-form-area .theme-btn button:hover {
-                    background-color: ${navyHoverColor} !important;
-                    border-color: ${navyHoverColor} !important;
+                    background-color: #5ecbf7 !important;
+                    border-color: #5ecbf7 !important;
+                    color: #001f3f !important;
                     transform: translateY(-2px);
-                    box-shadow: 0 10px 22px rgba(0, 31, 63, 0.25);
+                    box-shadow: 0 10px 22px rgba(129, 215, 249, 0.45);
                 }
 
                 .appointment-section .google-map {

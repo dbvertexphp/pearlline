@@ -248,7 +248,7 @@ $navy-light: #0a3366;
     .cta-primary-btn {
       display: block;
       text-align: center;
-      background: #ffffff;
+      background: #81d7f9;
       color: $navy;
       font-weight: 700;
       font-size: 15px;
@@ -256,11 +256,12 @@ $navy-light: #0a3366;
       border-radius: 12px;
       text-decoration: none;
       margin-bottom: 12px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 
       &:hover {
+        background: #5ecbf7;
         transform: translateY(-2px);
-        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+        box-shadow: 0 10px 22px rgba(129, 215, 249, 0.35);
       }
     }
 

@@ -100,23 +100,23 @@ const AboutBanner = () => {
                     display: inline-flex;
                     align-items: center;
                     justify-content: center;
-                    background-color: ${navyColor} !important;
-                    color: #ffffff !important;
-                    border: 2px solid ${navyColor} !important;
+                    background-color: #81d7f9 !important;
+                    color: #001f3f !important;
+                    border: 2px solid #81d7f9 !important;
                     padding: 12px 28px;
                     border-radius: 8px;
-                    font-weight: 600;
+                    font-weight: 700;
                     text-decoration: none;
-                    box-shadow: 0 8px 20px rgba(0, 31, 69, 0.22);
+                    box-shadow: 0 8px 20px rgba(129, 215, 249, 0.35);
                     transition: all 0.3s ease;
                 }
 
                 .about-section .theme-btn a:hover {
-                    background-color: #002f66 !important;
-                    border-color: #002f66 !important;
-                    color: #ffffff !important;
+                    background-color: #5ecbf7 !important;
+                    border-color: #5ecbf7 !important;
+                    color: #001f3f !important;
                     transform: translateY(-2px);
-                    box-shadow: 0 12px 24px rgba(0, 31, 69, 0.32);
+                    box-shadow: 0 12px 24px rgba(129, 215, 249, 0.48);
                 }
 
                 .about-section .about-rich-content {

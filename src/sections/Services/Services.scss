@@ -34,10 +34,10 @@
 
     a,
     button {
-      color: #001f3f !important; // Navy Blue text
+      color: #001f3f !important;
       text-decoration: none;
       font-weight: 700;
-      background: rgba(0, 31, 63, 0.1); // Soft Navy Blue tint
+      background: #81d7f9;
       padding: 15px 25px;
       display: inline-block;
       border-radius: 15px;
@@ -151,7 +151,7 @@
       }
 
       &:hover {
-        background: rgba(0, 31, 63, 0.18);
+        background: #5ecbf7;
         transform: translateY(-2px);
 
         svg {

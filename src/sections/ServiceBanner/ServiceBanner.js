@@ -18,16 +18,16 @@ const ServiceBanner = () => {
           display: inline-flex !important;
           align-items: center !important;
           justify-content: center !important;
-          background: ${navyColor} !important;
-          background-color: ${navyColor} !important;
+          background: #81d7f9 !important;
+          background-color: #81d7f9 !important;
           background-image: none !important;
-          color: #ffffff !important;
-          border: 2px solid ${navyColor} !important;
+          color: #001f3f !important;
+          border: 2px solid #81d7f9 !important;
           padding: 14px 30px !important;
           border-radius: 8px !important;
-          font-weight: 600 !important;
+          font-weight: 700 !important;
           text-decoration: none !important;
-          box-shadow: 0 8px 20px rgba(0, 31, 69, 0.22) !important;
+          box-shadow: 0 8px 20px rgba(129, 215, 249, 0.38) !important;
           transition: all 0.3s ease !important;
         }
 
@@ -39,12 +39,12 @@ const ServiceBanner = () => {
 
         .service-banner-section .service-banner-text .theme-btn a:hover,
         .service-banner-section .theme-btn a.navy-appointment-btn:hover {
-          background: #002f66 !important;
-          background-color: #002f66 !important;
-          border-color: #002f66 !important;
-          color: #ffffff !important;
+          background: #5ecbf7 !important;
+          background-color: #5ecbf7 !important;
+          border-color: #5ecbf7 !important;
+          color: #001f3f !important;
           transform: translateY(-2px) !important;
-          box-shadow: 0 12px 24px rgba(0, 31, 69, 0.32) !important;
+          box-shadow: 0 12px 24px rgba(129, 215, 249, 0.5) !important;
         }
       `}</style>
 
@@ -68,10 +68,10 @@ const ServiceBanner = () => {
                       to="/book-appointment"
                       className="navy-appointment-btn"
                       style={{
-                        backgroundColor: navyColor,
-                        background: navyColor,
-                        color: "#ffffff",
-                        borderColor: navyColor,
+                        backgroundColor: "#81d7f9",
+                        background: "#81d7f9",
+                        color: "#001f3f",
+                        borderColor: "#81d7f9",
                       }}>
                       Book an appointment
                     </Link>

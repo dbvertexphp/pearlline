@@ -35,21 +35,22 @@
     }
   }
 
-  // Button Navy Blue Styling
+  // Button Styling (#81d7f9)
   .theme-btn {
     a {
       display: inline-block;
-      background-color: #001f3f !important; // Navy Blue
-      color: $color-white !important;
+      background-color: #81d7f9 !important;
+      color: #001f3f !important;
       padding: 10px 22px;
       border-radius: 6px;
       text-decoration: none;
       font-size: 15px;
-      font-weight: 600;
+      font-weight: 700;
       transition: background-color 0.25s ease;
 
       &:hover {
-        background-color: #003366 !important;
+        background-color: #5ecbf7 !important;
+        color: #001f3f !important;
       }
     }
   }

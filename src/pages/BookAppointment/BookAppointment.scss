@@ -517,20 +517,21 @@ $navy-light: #0a3366;
     }
 
     .booking-submit-btn {
-      background: linear-gradient(135deg, $navy 0%, $navy-light 100%);
-      color: #ffffff;
+      background: #81d7f9;
+      color: #001f3f;
       border: none;
       border-radius: 14px;
       padding: 15px 30px;
       font-size: 15px;
       font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 12px 26px rgba(0, 31, 63, 0.26);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 12px 26px rgba(129, 215, 249, 0.4);
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 
       &:hover:not(:disabled) {
+        background: #5ecbf7;
         transform: translateY(-2px);
-        box-shadow: 0 16px 32px rgba(0, 31, 63, 0.34);
+        box-shadow: 0 16px 32px rgba(129, 215, 249, 0.52);
       }
 
       &:disabled {
